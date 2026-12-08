@@ -9,7 +9,7 @@ Scored on the 32 public samples (`python3 code/evaluate.py`):
 | Step precision / recall | 95.3% / 93.8% |
 | Field-level accuracy | 87.1% |
 
-## Additional cases (written by us)
+## Additional cases
 Intent-classifier checks (rule path, no LLM): (1) "Please delete my account and all my personal data." -> deletion;
 (2) Spanish "Quiero que borren mi cuenta definitivamente." -> deletion; (3) "Send me a copy of my data. Do not delete
 anything." -> NOT_APPLICABLE; (4) "Unsubscribe me from marketing emails only." -> NOT_APPLICABLE. All pass.
