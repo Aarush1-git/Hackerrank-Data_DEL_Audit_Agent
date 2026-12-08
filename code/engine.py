@@ -147,8 +147,6 @@ class Auditor:
         res = {}
         for rid, k0 in rids.items():
             kinds = {o.kind for o in self.by_rid.get(rid, []) if o.attrs.get("fcap", "") <= audit_at}
-            if not kinds and rid not in (extra or ()) and False:
-                continue
             kind = "marketing" if "marketing" in kinds else (k0 if k0 in kinds or not kinds else sorted(kinds)[0])
             if not kind:
                 continue
